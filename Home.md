@@ -14,6 +14,7 @@
   * Charging Character
   * Flying Character
   * flag to indicate touching ground or not
+  * sprite animations
 * Toggle/Switch Characters
 * Walls
 * Walls that can toggle based on interactive switches
