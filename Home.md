@@ -21,3 +21,12 @@
 * Pets
   * Touch pet to add to rotation
   * toggle to pet
+  * damage actions
+    * melee
+    * shoot
+    * charge
+* patrol points
+* AI for player chars and enemies
+  * A* path finding
+  * state AI actions
+* actors with hitpoints / destruction
