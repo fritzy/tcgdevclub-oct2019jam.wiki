@@ -3,8 +3,21 @@
 ## Plans
 ### Tools
 * Unity 2019.2.9f1 / 5f1?
-### Mechanics
+### Concepts
 * Top Down Shooter
 * Low resolution
 ### Setting
 * Space Station
+### Mechanics
+* Character movement
+  * Walking Character
+  * Charging Character
+  * Flying Character
+* Toggle/Switch Characters
+* Walls
+* Walls that can toggle based on interactive switches
+  * Stand on Switch
+  * Human interact switch
+* Pets
+  * Touch pet to add to rotation
+  * toggle to pet
