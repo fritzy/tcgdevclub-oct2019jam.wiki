@@ -13,6 +13,7 @@
   * Walking Character
   * Charging Character
   * Flying Character
+  * flag to indicate touching ground or not
 * Toggle/Switch Characters
 * Walls
 * Walls that can toggle based on interactive switches
